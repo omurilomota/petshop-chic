@@ -52,11 +52,11 @@ export function DemoApp({ route }: { route: string }) {
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-6 lg:px-8">
           <div className="flex items-center gap-3">
             <Brand subtitle="Painel" href="#/demo" />
-            <span className="hidden items-center gap-1.5 rounded-full border border-amber-200 bg-amber-50 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wider text-amber-800 sm:inline-flex">
+            <span className="hidden items-center gap-1.5 rounded-full border border-amber-200 bg-amber-50 px-2.5 py-1 text-[13px] font-semibold uppercase tracking-wider text-amber-800 sm:inline-flex">
               <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-amber-500" />
               Modo demonstração
             </span>
-            <span className="rounded-full bg-amber-100 px-2 py-0.5 text-[9px] font-semibold uppercase tracking-wider text-amber-800 sm:hidden">
+            <span className="rounded-full bg-amber-100 px-2 py-0.5 text-sm font-semibold uppercase tracking-wider text-amber-800 sm:hidden">
               Dados fictícios
             </span>
           </div>
@@ -64,7 +64,7 @@ export function DemoApp({ route }: { route: string }) {
             <button
               type="button"
               onClick={handleReset}
-              className="inline-flex items-center gap-1.5 rounded-full border border-cream-dark bg-white px-3 py-1.5 text-xs font-semibold text-coffee hover:border-rose/40 hover:text-rose"
+              className="inline-flex items-center gap-1.5 rounded-full border border-cream-dark bg-white px-3 py-1.5 text-sm font-semibold text-coffee hover:border-rose/40 hover:text-rose"
             >
               <DemoIcon name="refresh" className="h-3.5 w-3.5" />
               <span className="hidden sm:inline">Reiniciar demo</span>
@@ -72,7 +72,7 @@ export function DemoApp({ route }: { route: string }) {
             </button>
             <a
               href="#/"
-              className="inline-flex items-center gap-1.5 rounded-full bg-coffee px-3.5 py-1.5 text-xs font-semibold text-cream hover:bg-coffee-light"
+              className="inline-flex items-center gap-1.5 rounded-full bg-coffee px-3.5 py-1.5 text-sm font-semibold text-cream hover:bg-coffee-light"
             >
               <DemoIcon name="external" className="h-3.5 w-3.5" />
               Voltar ao site
@@ -89,7 +89,7 @@ export function DemoApp({ route }: { route: string }) {
                   key={item.page}
                   href={item.href}
                   className={cn(
-                    "flex flex-none items-center gap-2 rounded-full px-3 py-2 text-xs font-semibold transition",
+                    "flex flex-none items-center gap-2 rounded-full px-3 py-2 text-sm font-semibold transition",
                     active
                       ? "bg-coffee text-cream shadow-sm"
                       : "text-coffee hover:bg-blush-soft hover:text-rose",
@@ -109,7 +109,7 @@ export function DemoApp({ route }: { route: string }) {
       </main>
 
       <footer className="border-t border-cream-dark/70 bg-white/60 print:hidden">
-        <div className="mx-auto flex max-w-7xl flex-col gap-2 px-4 py-4 text-[11px] text-mocha sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
+        <div className="mx-auto flex max-w-7xl flex-col gap-2 px-4 py-4 text-[13px] text-mocha sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
           <p>
             <strong className="text-coffee">Dados fictícios para demonstração.</strong> Nenhum dado real da ChicPets é
             usado.

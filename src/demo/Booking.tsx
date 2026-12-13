@@ -191,7 +191,7 @@ export function Booking() {
             <span className="font-serif text-xl font-bold text-coffee">
               Chic<span className="text-rose">Pets</span>
             </span>
-            <span className="inline-block rounded-full bg-amber-100 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-amber-800">
+            <span className="inline-block rounded-full bg-amber-100 px-2 py-0.5 text-[13px] font-semibold uppercase tracking-wider text-amber-800">
               Demo
             </span>
           </a>
@@ -223,7 +223,7 @@ export function Booking() {
             <p className="mt-3 max-w-xl text-sm leading-relaxed text-coffee-light">
               Escolha o serviço, veja os horários livres e confirme. Leva menos de 1 minuto.
             </p>
-            <p className="mt-2 text-[11px] text-mocha">
+            <p className="mt-2 text-[13px] text-mocha">
               Agendamento salvo no sistema. Confirmação por WhatsApp.
             </p>
           </div>
@@ -301,7 +301,7 @@ export function Booking() {
                           </span>
                           <span className="min-w-0 flex-1">
                             <span className="block text-sm font-semibold text-coffee">{service.name}</span>
-                            <span className="block text-[11px] text-mocha">{service.durationMin} min</span>
+                            <span className="block text-[13px] text-mocha">{service.durationMin} min</span>
                           </span>
                           <span className="font-serif text-lg font-bold text-coffee">{formatBRL(service.price)}</span>
                           {selected && <DemoIcon name="check" className="h-4 w-4 flex-none text-emerald-600" />}
@@ -336,7 +336,7 @@ export function Booking() {
                     </span>
                     <div className="min-w-0 flex-1">
                       <p className="truncate text-sm font-semibold text-coffee">{selectedService.name}</p>
-                      <p className="text-[11px] text-mocha">
+                      <p className="text-[13px] text-mocha">
                         {selectedService.durationMin} min · {formatBRL(selectedService.price)}
                       </p>
                     </div>
@@ -374,7 +374,7 @@ export function Booking() {
                             >
                               <span
                                 className={cn(
-                                  "text-[10px] font-semibold uppercase tracking-wide",
+                                  "text-[13px] font-semibold uppercase tracking-wide",
                                   selected ? "text-white/75" : "text-mocha",
                                 )}
                               >
@@ -383,7 +383,7 @@ export function Booking() {
                               <span className={cn("mt-0.5 font-serif text-xl font-bold", selected ? "text-white" : "text-coffee")}>
                                 {date.getDate()}
                               </span>
-                              <span className={cn("text-[10px]", selected ? "text-white/75" : "text-mocha")}>
+                              <span className={cn("text-[13px]", selected ? "text-white/75" : "text-mocha")}>
                                 {MONTHS_SHORT[date.getMonth()]}
                               </span>
                             </button>
@@ -404,7 +404,7 @@ export function Booking() {
                         <div className="mt-2 space-y-4">
                           {morningSlots.length > 0 && (
                             <div>
-                              <p className="text-[11px] font-semibold uppercase tracking-wide text-mocha">Manhã</p>
+                              <p className="text-[13px] font-semibold uppercase tracking-wide text-mocha">Manhã</p>
                               <div className="mt-2 grid grid-cols-4 gap-2 sm:grid-cols-6">
                                 {morningSlots.map((slot) => (
                                   <button
@@ -426,7 +426,7 @@ export function Booking() {
                           )}
                           {afternoonSlots.length > 0 && (
                             <div>
-                              <p className="text-[11px] font-semibold uppercase tracking-wide text-mocha">Tarde</p>
+                              <p className="text-[13px] font-semibold uppercase tracking-wide text-mocha">Tarde</p>
                               <div className="mt-2 grid grid-cols-4 gap-2 sm:grid-cols-6">
                                 {afternoonSlots.map((slot) => (
                                   <button
@@ -483,7 +483,7 @@ export function Booking() {
                     <p className="font-semibold text-coffee">
                       {selectedService.name} · {formatDateShort(selectedDate)} às {selectedSlot}
                     </p>
-                    <p className="mt-0.5 text-[11px] text-mocha">
+                    <p className="mt-0.5 text-[13px] text-mocha">
                       {selectedService.durationMin} min · {formatBRL(selectedService.price)} · pagamento na loja
                     </p>
                   </div>
@@ -507,7 +507,7 @@ export function Booking() {
                           placeholder="Como podemos te chamar?"
                           className={cn(inputClass, errors.clientName && "border-red-300 focus:border-red-500 focus:ring-red-200")}
                         />
-                        {errors.clientName && <p className="mt-1 text-[11px] text-red-600">{errors.clientName}</p>}
+                        {errors.clientName && <p className="mt-1 text-[13px] text-red-600">{errors.clientName}</p>}
                       </div>
                       <div>
                         <label className={labelClass} htmlFor="phone">
@@ -522,7 +522,7 @@ export function Booking() {
                           placeholder="(18) 99999-9999"
                           className={cn(inputClass, errors.phone && "border-red-300 focus:border-red-500 focus:ring-red-200")}
                         />
-                        {errors.phone && <p className="mt-1 text-[11px] text-red-600">{errors.phone}</p>}
+                        {errors.phone && <p className="mt-1 text-[13px] text-red-600">{errors.phone}</p>}
                       </div>
                       <div className="sm:col-span-2">
                         <label className={labelClass} htmlFor="petName">
@@ -535,7 +535,7 @@ export function Booking() {
                           placeholder="Ex.: Thor"
                           className={cn(inputClass, errors.petName && "border-red-300 focus:border-red-500 focus:ring-red-200")}
                         />
-                        {errors.petName && <p className="mt-1 text-[11px] text-red-600">{errors.petName}</p>}
+                        {errors.petName && <p className="mt-1 text-[13px] text-red-600">{errors.petName}</p>}
                       </div>
                     </div>
 
@@ -645,7 +645,7 @@ export function Booking() {
                         />
                         <span>Autorizo o contato pelo WhatsApp sobre este agendamento.</span>
                       </label>
-                      {errors.consent && <p className="mt-1 text-[11px] text-red-600">{errors.consent}</p>}
+                      {errors.consent && <p className="mt-1 text-[13px] text-red-600">{errors.consent}</p>}
                     </div>
 
                     <div className="mt-6 flex flex-col-reverse gap-2 sm:flex-row sm:justify-between">
@@ -680,33 +680,33 @@ export function Booking() {
 
                   <div className="mt-5 grid gap-2 text-left sm:grid-cols-2">
                     <div className="rounded-xl bg-cream p-3">
-                      <p className="text-[10px] font-semibold uppercase tracking-wide text-mocha">Serviço</p>
+                      <p className="text-[13px] font-semibold uppercase tracking-wide text-mocha">Serviço</p>
                       <p className="mt-0.5 text-sm font-semibold text-coffee">{confirmedService.name}</p>
-                      <p className="text-[11px] text-mocha">{formatBRL(confirmed.price)} · pagamento na loja</p>
+                      <p className="text-[13px] text-mocha">{formatBRL(confirmed.price)} · pagamento na loja</p>
                     </div>
                     <div className="rounded-xl bg-cream p-3">
-                      <p className="text-[10px] font-semibold uppercase tracking-wide text-mocha">Quando</p>
+                      <p className="text-[13px] font-semibold uppercase tracking-wide text-mocha">Quando</p>
                       <p className="mt-0.5 text-sm font-semibold text-coffee">
                         {formatDateShort(confirmed.date)} às {confirmed.start}
                       </p>
-                      <p className="text-[11px] capitalize text-mocha">{formatDateLong(confirmed.date)}</p>
+                      <p className="text-[13px] capitalize text-mocha">{formatDateLong(confirmed.date)}</p>
                     </div>
                     <div className="rounded-xl bg-cream p-3">
-                      <p className="text-[10px] font-semibold uppercase tracking-wide text-mocha">Pet</p>
+                      <p className="text-[13px] font-semibold uppercase tracking-wide text-mocha">Pet</p>
                       <p className="mt-0.5 text-sm font-semibold text-coffee">{form.petName}</p>
-                      <p className="text-[11px] text-mocha">
+                      <p className="text-[13px] text-mocha">
                         {form.species === "dog" ? "Cão" : "Gato"} · {form.breed || "SRD"}
                       </p>
                     </div>
                     <div className="rounded-xl bg-cream p-3">
-                      <p className="text-[10px] font-semibold uppercase tracking-wide text-mocha">Tutor</p>
+                      <p className="text-[13px] font-semibold uppercase tracking-wide text-mocha">Tutor</p>
                       <p className="mt-0.5 text-sm font-semibold text-coffee">{form.clientName}</p>
-                      <p className="text-[11px] text-mocha">{formatPhone(form.phone)}</p>
+                      <p className="text-[13px] text-mocha">{formatPhone(form.phone)}</p>
                     </div>
                     <div className="rounded-xl bg-cream p-3">
-                      <p className="text-[10px] font-semibold uppercase tracking-wide text-mocha">Taxi dog</p>
+                      <p className="text-[13px] font-semibold uppercase tracking-wide text-mocha">Taxi dog</p>
                       <p className="mt-0.5 text-sm font-semibold text-coffee">{form.needsTaxi ? "Sim (busca e entrega)" : "Não"}</p>
-                      <p className="text-[11px] text-mocha">{form.needsTaxi ? "O dono busca e leva o pet" : "Tutor traz o pet"}</p>
+                      <p className="text-[13px] text-mocha">{form.needsTaxi ? "O dono busca e leva o pet" : "Tutor traz o pet"}</p>
                     </div>
                   </div>
 
@@ -730,7 +730,7 @@ export function Booking() {
                     </a>
                   </div>
 
-                  <div className="mt-4 flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-[11px] text-mocha">
+                  <div className="mt-4 flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-[13px] text-mocha">
                     <a href={`#/demo/agenda?data=${confirmed.date}`} className="font-semibold text-rose hover:text-rose-dark">
                       Ver na agenda do dono
                     </a>
@@ -740,7 +740,7 @@ export function Booking() {
                     </button>
                   </div>
 
-                  <p className="mt-4 text-[11px] leading-relaxed text-amber-700">
+                  <p className="mt-4 text-[13px] leading-relaxed text-amber-700">
                     Agendamento salvo. Aparece na agenda do painel.
                   </p>
                 </div>
@@ -778,13 +778,13 @@ export function Booking() {
                     : "—"}
                 </span>
               </div>
-              <p className="mt-1 text-[11px] text-mocha">Pagamento na loja. Sem taxa de agendamento.</p>
+              <p className="mt-1 text-[13px] text-mocha">Pagamento na loja. Sem taxa de agendamento.</p>
             </Card>
           </aside>
         </div>
       </main>
 
-      <footer className="mx-auto max-w-6xl border-t border-cream-dark px-4 py-5 text-center text-[11px] text-mocha sm:px-6">
+      <footer className="mx-auto max-w-6xl border-t border-cream-dark px-4 py-5 text-center text-[13px] text-mocha sm:px-6">
         <p>
           ChicPets · {BUSINESS.address}
         </p>

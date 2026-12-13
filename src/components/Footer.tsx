@@ -16,7 +16,7 @@ export function Footer() {
       </div>
 
       {/* Crédito discreto: baixo contraste de propósito, some no meio do rodapé. */}
-      <p className="mt-5 text-center text-[11px] tracking-wide text-mocha/50">
+      <p className="mt-5 text-center text-[13px] tracking-wide text-mocha/50">
         {CREDITS.url ? (
           <a
             href={CREDITS.url}
@@ -32,7 +32,7 @@ export function Footer() {
         )}
       </p>
 
-      <p className="mt-1 text-center text-[11px] tracking-wide text-mocha/60">
+      <p className="mt-1 text-center text-[13px] tracking-wide text-mocha/60">
         <a href="#/agendar" className="inline-block py-1 font-semibold text-rose hover:text-rose-dark">
           Agendar online
         </a>

@@ -43,7 +43,7 @@ export function BookingSection() {
         >
           Agendar agora
         </a>
-        <p className="mt-3 text-xs text-mocha">
+        <p className="mt-3 text-sm text-mocha">
           Demonstração com dados fictícios. O agendamento real será ativado no teste de 30 dias da ChicPets.
         </p>
       </div>

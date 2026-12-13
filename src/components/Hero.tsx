@@ -58,7 +58,7 @@ export function Hero() {
               Ver serviços
             </a>
           </div>
-          <p className="mt-3 text-xs text-mocha">
+          <p className="mt-3 text-sm text-mocha">
             Confirmação na hora, sem esperar resposta.{" "}
             <a
               href={waLink("Olá! Gostaria de agendar banho e tosa na ChicPets.")}
