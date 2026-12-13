@@ -91,7 +91,7 @@ function AppContent() {
 
     const robots = document.querySelector('meta[name="robots"]');
     if (robots) {
-      robots.setAttribute("content", isDemo || isBooking || isLogin || isResetPassword ? "noindex, nofollow" : "index, follow");
+      robots.setAttribute("content", "noindex, nofollow");
     }
   }, [isBooking, isDemo, isLogin, isResetPassword]);
 
